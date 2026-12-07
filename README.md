@@ -1,10 +1,12 @@
-<!-- ADHITYA.exe | NEXUS ENGINEERING UNIVERSE v3.0 -->
-<!-- Replace: YOUR_USERNAME, YOUR_LINKEDIN, YOUR_EMAIL -->
-<!-- Keep the /assets folder next to this file (profile repo root) -->
+<!-- ADHITYA.exe | NEXUS ENGINEERING UNIVERSE v4.0 — single-file edition -->
+<!-- NO assets folder needed. Just find & replace these 3 placeholders: -->
+<!--   YOUR_USERNAME   YOUR_LINKEDIN   YOUR_EMAIL                       -->
+
+<a id="top"></a>
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="ADHITYA.exe — Artificial Intelligence, Engineering, Space"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,30:10283A,65:13516A,100:050810&height=250&section=header&text=ADHITYA.exe&fontSize=72&fontColor=EAFBFF&fontAlignY=38&animation=twinkling&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ENGINEERING%20%7C%20SPACE&descAlignY=60&descSize=14" alt="ADHITYA.exe banner"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=900&color=35DDF5&center=true&vCenter=true&width=720&lines=%3E+INITIALIZING+A.L.I.T.A...;%3E+LOADING+NEURAL+MODULES...+%5BOK%5D;%3E+VISION+LAB...+%5BONLINE%5D;%3E+ORBITAL+SYSTEMS...+%5BONLINE%5D;%3E+BEYOND+CODE.+BEYOND+LIMITS." alt="Typing animation"/>
 
@@ -19,11 +21,22 @@
 
 **`ENGINEERING TOMORROW. EXPLORING BEYOND.`**
 
-</div>
-
 <br/>
 
-<img src="assets/sec-00.svg" width="100%" alt="00 — BOOT SEQUENCE"/>
+<!-- NAVIGATION DECK -->
+<a href="#operator"><img src="https://img.shields.io/badge/01-OPERATOR-101820?style=flat-square&labelColor=C99B3B&color=101820"/></a>
+<a href="#armoury"><img src="https://img.shields.io/badge/02-ARMOURY-101820?style=flat-square&labelColor=C99B3B&color=101820"/></a>
+<a href="#divisions"><img src="https://img.shields.io/badge/03-DIVISIONS-101820?style=flat-square&labelColor=C99B3B&color=101820"/></a>
+<a href="#missions"><img src="https://img.shields.io/badge/04-MISSIONS-101820?style=flat-square&labelColor=C99B3B&color=101820"/></a>
+<a href="#command"><img src="https://img.shields.io/badge/05-COMMAND-101820?style=flat-square&labelColor=C99B3B&color=101820"/></a>
+<a href="#flightplan"><img src="https://img.shields.io/badge/06-FLIGHT%20PLAN-101820?style=flat-square&labelColor=C99B3B&color=101820"/></a>
+<a href="#contact"><img src="https://img.shields.io/badge/08-CONTACT-101820?style=flat-square&labelColor=C99B3B&color=101820"/></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:35DDF5,100:050810&height=2" width="100%"/>
+
+## ◈ 00 — BOOT SEQUENCE
 
 ```text
 ┌──[ adhitya@nexus-core ]──[ ~/profile ]
@@ -38,54 +51,35 @@
 SYSTEM READY. WELCOME, VISITOR.
 ```
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:C99B3B,100:050810&height=2" width="100%"/>
 
-<img src="assets/sec-01.svg" width="100%" alt="01 — OPERATOR PROFILE"/>
+<a id="operator"></a>
 
-<table>
-<tr>
-<td width="62%" valign="top">
+## ◈ 01 — OPERATOR PROFILE
 
-### ADHITYA BALAKRISHNAA
-
-```json
-{
-  "role": "Aspiring AI / ML Engineer",
-  "education": "B.Tech — Artificial Intelligence & Data Science",
-  "focus": ["Deep Learning", "Computer Vision", "LLM Systems"],
-  "obsession": "AI for space technology 🛰️",
-  "currently_building": "A.L.I.T.A. — personal AI system",
-  "fuel": "curiosity + ☕ + late-night debugging",
-  "status": "always learning"
-}
+```text
+      ╭───────────╮        adhitya@nexus-core
+   ╭──┤ ◉       ◉ ├──╮     ───────────────────────────────────────────
+   │  │     ▂     │  │     Operator  : ADHITYA BALAKRISHNAA
+   ╰──┤   ╰─────╯ ├──╯     Degree    : B.Tech — AI & Data Science
+      ╰─────┬─┬───╯        Role      : Aspiring AI / ML Engineer
+        ╭───┴─┴───╮        Focus     : Deep Learning · Computer Vision
+        │ A.L.I.T.A│        Obsession : AI for Space Technology 🛰️
+        ╰─────────╯        Building  : A.L.I.T.A. — personal AI system
+                           Fuel      : curiosity + ☕ + late-night debugging
+                           Status    : always learning ●
 ```
 
+> [!NOTE]
 > **CURRENT MISSION —** Build strong engineering foundations and turn ideas into practical, intelligent applications.
 
-</td>
-<td width="38%" align="center" valign="middle">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:35DDF5,100:050810&height=2" width="100%"/>
 
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="190" alt="Animated coding illustration"/>
+<a id="armoury"></a>
 
-**A.L.I.T.A.**
-`PERSONAL AI SYSTEM`
-
-![status](https://img.shields.io/badge/SYSTEM-ONLINE-24A879?style=flat-square&labelColor=101820)
-![mode](https://img.shields.io/badge/MODE-LEARNING-35DDF5?style=flat-square&labelColor=101820)
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="assets/sec-02.svg" width="100%" alt="02 — TECHNOLOGY ARMOURY"/>
+## ◈ 02 — TECHNOLOGY ARMOURY
 
 <div align="center">
-
-<img src="assets/orbit.svg" width="760" alt="Technologies orbiting the A.L.I.T.A. core"/>
-
-<br/>
 
 | 💻 LANGUAGES | 🧠 AI / ML / DATA | 🛠️ TOOLS & ENVIRONMENT |
 |:---:|:---:|:---:|
@@ -101,8 +95,7 @@ SYSTEM READY. WELCOME, VISITOR.
 
 </div>
 
-<details>
-<summary><b>🗺️ Skill Constellation (click to expand)</b></summary>
+### 🗺️ Skill Constellation
 
 ```mermaid
 mindmap
@@ -125,11 +118,11 @@ mindmap
       AI Products
 ```
 
-</details>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:C99B3B,100:050810&height=2" width="100%"/>
 
-<br/>
+<a id="divisions"></a>
 
-<img src="assets/sec-03.svg" width="100%" alt="03 — ENGINEERING DIVISIONS"/>
+## ◈ 03 — ENGINEERING DIVISIONS
 
 <table>
 <tr>
@@ -190,25 +183,78 @@ Python apps · Version control · AI products
 </tr>
 </table>
 
-<sub>⚙️ *Bars are a self-assessment of current momentum, not a ceiling. Edit anytime.*</sub>
+### 🧭 Focus Allocation
 
-<br/>
+```mermaid
+pie showData title Where my energy goes (edit the numbers)
+    "Deep Learning" : 30
+    "Computer Vision" : 25
+    "LLM / A.L.I.T.A." : 25
+    "Space AI Research" : 20
+```
 
-<img src="assets/sec-04.svg" width="100%" alt="04 — MISSION ARCHIVE"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:35DDF5,100:050810&height=2" width="100%"/>
 
-<div align="center">
+<a id="missions"></a>
 
-<img src="assets/mission-001.svg" width="49%" alt="Mission 001 — SpaceLens AI"/>
-<img src="assets/mission-002.svg" width="49%" alt="Mission 002 — GameSense AI"/>
-<img src="assets/mission-003.svg" width="49%" alt="Mission 003 — A.L.I.T.A."/>
-<img src="assets/mission-004.svg" width="49%" alt="Mission 004 — AquaMind"/>
+## ◈ 04 — MISSION ARCHIVE
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>🧬 Inside A.L.I.T.A. — system architecture (click to expand)</b></summary>
+### 🚀 MISSION 001 — SPACELENS AI
+![](https://img.shields.io/badge/STATUS-ACTIVE-24A879?style=flat-square&labelColor=101820) ![](https://img.shields.io/badge/CLASS-VISION-35DDF5?style=flat-square&labelColor=101820)
 
-<br/>
+**SPACECRAFT IMAGE ANALYSIS & DAMAGE DETECTION**
+
+AI-based image analysis for identifying potential spacecraft solar panel damage.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![CNN](https://img.shields.io/badge/CNN-13516A?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 MISSION 002 — GAMESENSE AI
+![](https://img.shields.io/badge/STATUS-ACTIVE-24A879?style=flat-square&labelColor=101820) ![](https://img.shields.io/badge/CLASS-ANALYTICS-35DDF5?style=flat-square&labelColor=101820)
+
+**AI-POWERED GAMING ANALYTICS**
+
+Analysing gameplay recordings to understand player behaviour, performance and improvement opportunities.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-13516A?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 MISSION 003 — A.L.I.T.A.
+![](https://img.shields.io/badge/STATUS-BUILDING-C99B3B?style=flat-square&labelColor=101820) ![](https://img.shields.io/badge/CLASS-ASSISTANT-35DDF5?style=flat-square&labelColor=101820)
+
+**PERSONAL AI ASSISTANT**
+
+A modular personal AI assistant with intelligent interaction and automation capabilities.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LLM Integration](https://img.shields.io/badge/LLM%20Integration-13516A?style=flat-square) ![Modular](https://img.shields.io/badge/Modular%20Architecture-173B50?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌊 MISSION 004 — AQUAMIND
+![](https://img.shields.io/badge/STATUS-RESEARCH-20BFE0?style=flat-square&labelColor=101820) ![](https://img.shields.io/badge/CLASS-MARINE-35DDF5?style=flat-square&labelColor=101820)
+
+**MARINE COMMUNICATION INTELLIGENCE**
+
+Research exploration into marine communication systems and intelligent analysis.
+
+![AI Research](https://img.shields.io/badge/AI%20Research-13516A?style=flat-square) ![Communication Systems](https://img.shields.io/badge/Communication%20Systems-173B50?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+### 🧬 Inside A.L.I.T.A.
 
 ```mermaid
 flowchart LR
@@ -221,13 +267,14 @@ flowchart LR
     T --> O
 ```
 
-<sub>Conceptual architecture — adjust to match your actual build.</sub>
+> [!TIP]
+> The diagram above is a conceptual architecture. Edit the nodes to match your real build.
 
-</details>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:C99B3B,100:050810&height=2" width="100%"/>
 
-<br/>
+<a id="command"></a>
 
-<img src="assets/sec-05.svg" width="100%" alt="05 — GITHUB COMMAND CENTRE"/>
+## ◈ 05 — GITHUB COMMAND CENTRE
 
 <div align="center">
 
@@ -244,17 +291,28 @@ flowchart LR
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies"/>
+<img width="90%" src="https://ghchart.rshah.org/35DDF5/YOUR_USERNAME" alt="Contribution chart"/>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" alt="Contribution snake"/>
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies"/>
 
 </div>
 
-<br/>
+<!--
+OPTIONAL — Contribution snake (needs the snake.yml workflow run once).
+Remove this comment wrapper after the first successful run:
 
-<img src="assets/sec-06.svg" width="100%" alt="06 — FLIGHT PLAN"/>
+<div align="center">
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" alt="Contribution snake"/>
+</div>
+-->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:35DDF5,100:050810&height=2" width="100%"/>
+
+<a id="flightplan"></a>
+
+## ◈ 06 — FLIGHT PLAN
 
 ```mermaid
 timeline
@@ -294,9 +352,9 @@ timeline
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:C99B3B,100:050810&height=2" width="100%"/>
 
-<img src="assets/sec-07.svg" width="100%" alt="07 — CLASSIFIED"/>
+## ◈ 07 — CLASSIFIED
 
 <details>
 <summary><b>🔐 ACCESS RESTRICTED — click to attempt decryption</b></summary>
@@ -308,19 +366,26 @@ timeline
   ██████████████████████████ 100%
 
 ACCESS GRANTED.
-
-You scrolled all the way down here — you're my kind of person.
-Got a wild AI, vision or space idea? Let's build it together.
 ```
 
-> 💡 **Ask me about:** computer vision · AI for space · building a modular AI assistant
-> 🤝 **Open to:** research ideas, hackathons, open-source AI projects
+$$
+\lim_{t \to \infty} \text{curiosity}(t) = \textbf{ADHITYA.exe}
+$$
+
+You scrolled all the way down here, so you're my kind of person.
+Got a wild AI, vision or space idea? Let's build it together.
+
+> [!IMPORTANT]
+> **Ask me about:** computer vision · AI for space · building a modular AI assistant
+> **Open to:** research ideas, hackathons, open-source AI projects
 
 </details>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050810,50:35DDF5,100:050810&height=2" width="100%"/>
 
-<img src="assets/sec-08.svg" width="100%" alt="08 — TRANSMISSION CHANNELS"/>
+<a id="contact"></a>
+
+## ◈ 08 — TRANSMISSION CHANNELS
 
 <div align="center">
 
@@ -334,8 +399,14 @@ Got a wild AI, vision or space idea? Let's build it together.
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="A.L.I.T.A. system standby"/>
+<a href="#top"><img src="https://img.shields.io/badge/%E2%86%91%20RETURN%20TO%20LAUNCHPAD-101820?style=for-the-badge&labelColor=C99B3B"/></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,40:10283A,80:13516A,100:050810&height=140&section=footer&animation=twinkling" alt="footer"/>
+
+### A.L.I.T.A. // SYSTEM STANDBY
 
 **THE FUTURE IS NOT A DESTINATION. IT'S AN ENGINEERING CHALLENGE.**
+
+`ADHITYA.exe // END OF TRANSMISSION`
 
 </div>
