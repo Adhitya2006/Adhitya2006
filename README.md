@@ -1,50 +1,78 @@
 <!-- ====================================================== -->
-<!-- ADHITYA.exe | NEXUS ENGINEERING UNIVERSE               -->
-<!-- PERSONAL DEVELOPER PROFILE // A.L.I.T.A. TELEMETRY v3.0 -->
+<!-- ADHITYA.exe | NEXUS ENGINEERING UNIVERSE v2.0          -->
+<!-- Replace every YOUR_USERNAME / YOUR_LINKEDIN / YOUR_EMAIL -->
 <!-- ====================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,30:10283A,65:13516A,100:050810&height=230&section=header&text=ADHITYA.exe&fontSize=70&fontColor=EAFBFF&fontAlignY=38&desc=AI%20%26%20ML%20%7C%20COMPUTER%20VISION%20%7C%20SPACE%20%26%20MARINE%20INTELLIGENCE&descAlignY=60&descSize=13"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050810,35:10283A,70:13516A,100:050810&height=260&section=header&text=ADHITYA.exe&fontSize=72&fontColor=EAFBFF&fontAlignY=40&animation=twinkling&desc=ARTIFICIAL%20INTELLIGENCE%20%C2%B7%20ENGINEERING%20%C2%B7%20SPACE&descAlignY=62&descSize=14"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=16&duration=2400&pause=850&color=35DDF5&center=true&vCenter=true&width=740&lines=BOOTING+A.L.I.T.A.+KERNEL+v3.0...;CALIBRATING+OPTICAL+%26+TELEMETRY+SENSORS;TURNING+RAW+SIGNALS+INTO+INTELLIGENT+SYSTEMS;FROM+ORBITAL+ARRAYS+TO+DEEP-OCEAN+CHANNELS;BEYOND+CODE.+BEYOND+LIMITS." />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=900&color=35DDF5&center=true&vCenter=true&width=720&lines=%3E+INITIALIZING+A.L.I.T.A...;%3E+LOADING+NEURAL+MODULES...+%5BOK%5D;%3E+VISION+LAB...+%5BONLINE%5D;%3E+ORBITAL+SYSTEMS...+%5BONLINE%5D;%3E+BEYOND+CODE.+BEYOND+LIMITS." alt="Typing animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/OPERATOR-ADHITYA-C99B3B?style=for-the-badge&labelColor=101820"/>
+<img src="https://img.shields.io/badge/DOMAIN-ARTIFICIAL%20INTELLIGENCE-20BFE0?style=for-the-badge&labelColor=101820"/>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-24A879?style=for-the-badge&labelColor=101820"/>
+<img src="https://img.shields.io/badge/CLEARANCE-LEVEL%205-D9534F?style=for-the-badge&labelColor=101820"/>
 
 <br/><br/>
 
-<!-- CUSTOM SVG TELEMETRY HUD -->
-<img width="100%" alt="A.L.I.T.A. Telemetry HUD" src='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="820" height="118" viewBox="0 0 820 118"><rect x="1" y="1" width="818" height="116" rx="12" fill="%23080D16" stroke="%231B4965" stroke-width="1.5"/><circle cx="62" cy="59" r="36" fill="none" stroke="%23173B50" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="62" cy="59" r="22" fill="none" stroke="%2335DDF5" stroke-width="1.5" opacity="0.75"/><circle cx="62" cy="59" r="5" fill="%23C99B3B"/><line x1="62" y1="59" x2="90" y2="39" stroke="%2335DDF5" stroke-width="2"/><text x="122" y="36" fill="%2335DDF5" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold">A.L.I.T.A. // LIVE SYSTEM TELEMETRY</text><text x="122" y="58" fill="%23EAFBFF" font-family="JetBrains Mono, monospace" font-size="13">OPERATOR: ADHITYA BALAKRISHNAA   |   SECTOR: AI &amp; DATA SCIENCE</text><text x="122" y="80" fill="%238FB8CA" font-family="JetBrains Mono, monospace" font-size="12">VISION PIPELINE: READY   |   ORBITAL &amp; MARINE LABS: ACTIVE   |   ITERATION LOOP: CONTINUOUS</text><rect x="655" y="24" width="140" height="28" rx="6" fill="%230E2433" stroke="%2324A879" stroke-width="1"/><text x="725" y="43" fill="%234CE0A8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" text-anchor="middle">STATUS: ONLINE</text><rect x="655" y="62" width="140" height="28" rx="6" fill="%231A160B" stroke="%23C99B3B" stroke-width="1"/><text x="725" y="81" fill="%23E6BE6A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" text-anchor="middle">BUILD MODE: ON</text></svg>'/>
+**`ENGINEERING TOMORROW. EXPLORING BEYOND.`**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,35DDF5,C99B3B,0&height=2&section=header" width="80%"/>
 
 </div>
 
+## ◈ 00 — BOOT SEQUENCE
+
+```text
+┌──[ adhitya@nexus-core ]──[ ~/profile ]
+└─$ ./boot.sh --verbose
+
+[  OK  ] Mounting neural modules ............ done
+[  OK  ] Calibrating computer vision ........ done
+[  OK  ] Linking orbital telemetry .......... done
+[  OK  ] Waking A.L.I.T.A. .................. done
+[ WARN ] Curiosity level exceeds safe limits  ← expected behaviour
+
+SYSTEM READY. WELCOME, VISITOR.
+```
+
 ---
 
-## ◈ 01 — OPERATOR DOSSIER
+## ◈ 01 — OPERATOR PROFILE
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="62%" valign="top">
 
 ### ADHITYA BALAKRISHNAA
-`ROLE: ASPIRING AI / ML ENGINEER` • `FOCUS: VISION, INTELLIGENCE & EXTREME DOMAINS`
 
-I enjoy taking messy, high-dimensional signals—images, video frames, sensor streams, and language—and engineering models that make sense of them in the real world. My sweet spot sits right between **machine learning fundamentals**, **computer vision**, and **ambitious domain problems** like space systems and underwater environments.
+```json
+{
+  "role": "Aspiring AI / ML Engineer",
+  "education": "B.Tech — Artificial Intelligence & Data Science",
+  "focus": ["Deep Learning", "Computer Vision", "LLM Systems"],
+  "obsession": "AI for space technology 🛰️",
+  "currently_building": "A.L.I.T.A. — personal AI system",
+  "fuel": "curiosity + ☕ + late-night debugging",
+  "status": "always learning"
+}
+```
 
-* 🎓 **B.Tech in Artificial Intelligence & Data Science**
-* 🧠 **Deep Learning & Predictive Systems** — designing, training, and evaluating neural models
-* 👁️ **Computer Vision** — object detection, visual inspection, and frame-level analytics
-* 🛰️ **Space & Ocean Exploration** — applying AI where sensing and reliability really count
+> **CURRENT MISSION —** Build strong engineering foundations and turn ideas into practical, intelligent applications.
 
 </td>
-<td width="35%" align="center" valign="middle">
+<td width="38%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="175" alt="Animated coding illustration"/>
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="190" alt="Animated coding illustration"/>
 
-<br/><br/>
+**A.L.I.T.A.**
+`PERSONAL AI SYSTEM`
 
-`A.L.I.T.A. SUBSYSTEMS`  
-`[✓] Perception & Vision`  
-`[✓] Reasoning & Agents`  
-`[↻] Autonomous Field Ops`
+![status](https://img.shields.io/badge/SYSTEM-ONLINE-24A879?style=flat-square&labelColor=101820)
+![mode](https://img.shields.io/badge/MODE-LEARNING-35DDF5?style=flat-square&labelColor=101820)
 
 </td>
 </tr>
@@ -52,18 +80,316 @@ I enjoy taking messy, high-dimensional signals—images, video frames, sensor st
 
 ---
 
-## ◈ 02 — HOW THE SYSTEMS CONNECT
+## ◈ 02 — TECHNOLOGY ARMOURY
 
-Instead of treating AI, vision, and hardware as separate silos, I approach projects as connected loops:
+<div align="center">
+
+| 💻 LANGUAGES | 🧠 AI / ML / DATA | 🛠️ TOOLS & ENVIRONMENT |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=python,cpp,js,html,mysql&theme=dark&perline=5"/> | <img src="https://skillicons.dev/icons?i=tensorflow,opencv,anaconda,jupyter&theme=dark&perline=4"/> | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,arduino&theme=dark&perline=6"/> |
+
+</div>
+
+### 🔬 Research Queue
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Deep%20Learning-RESEARCH-173B50?style=for-the-badge&logo=tensorflow&logoColor=35DDF5"/>
+<img src="https://img.shields.io/badge/Transformers-EXPLORING-173B50?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-EXPLORING-173B50?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/XGBoost-EXPLORING-173B50?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Space%20AI-RESEARCH-173B50?style=for-the-badge"/>
+
+</div>
+
+### 🗺️ Skill Constellation
+
+```mermaid
+mindmap
+  root((ADHITYA))
+    Neural Systems
+      Machine Learning
+      Deep Learning
+      Predictive Modelling
+    Vision Lab
+      CNN Architectures
+      Object Detection
+      Image Classification
+    Orbital Systems
+      Satellite Imagery
+      Aerospace Intelligence
+      Autonomous Systems
+    Software Forge
+      Python
+      Git and Linux
+      AI Products
+```
+
+---
+
+## ◈ 03 — ENGINEERING DIVISIONS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 NEURAL SYSTEMS
+*Artificial Intelligence & Machine Learning*
 
 ```text
-  [ Raw Data / Visuals / Telemetry ]
-                 │
-                 ▼
-  [ Preprocessing & Feature Extraction ]  (OpenCV, Python, Pipelines)
-                 │
-                 ▼
-  [ Learning & Inference Engine ]         (Deep Learning, Vision, ML)
-                 │
-                 ▼
-  [ Actionable Insight / Automation ]     (Diagnostics, Agents, Analytics)
+ML ▰▰▰▰▰▰▰▱▱▱
+DL ▰▰▰▰▰▰▱▱▱▱
+NN ▰▰▰▰▰▰▱▱▱▱
+```
+Predictive modelling · Intelligent applications
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ VISION LAB
+*Computer Vision & Image Intelligence*
+
+```text
+IMG ▰▰▰▰▰▰▰▱▱▱
+CNN ▰▰▰▰▰▰▱▱▱▱
+OBJ ▰▰▰▰▰▱▱▱▱▱
+```
+Image processing · Classification · Visual analysis
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛰️ ORBITAL SYSTEMS
+*AI & Space Technology*
+
+```text
+SAT ▰▰▰▰▰▱▱▱▱▱
+AUT ▰▰▰▰▱▱▱▱▱▱
+SPC ▰▰▰▰▰▱▱▱▱▱
+```
+Satellite image analysis · Aerospace intelligence
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ SOFTWARE FORGE
+*Engineering & Development*
+
+```text
+PY  ▰▰▰▰▰▰▰▰▱▱
+GIT ▰▰▰▰▰▰▰▱▱▱
+LNX ▰▰▰▰▰▰▱▱▱▱
+```
+Python apps · Version control · AI products
+
+</td>
+</tr>
+</table>
+
+<sub>⚙️ *Bars are a self-assessment of current momentum, not a ceiling. Edit them anytime.*</sub>
+
+---
+
+## ◈ 04 — MISSION ARCHIVE
+
+<div align="center">
+<img src="https://img.shields.io/badge/RESEARCH%20%26%20DEVELOPMENT-ACTIVE-C99B3B?style=for-the-badge&labelColor=101820"/>
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 MISSION 001 — SPACELENS AI
+![](https://img.shields.io/badge/CLASS-VISION-35DDF5?style=flat-square&labelColor=101820)
+![](https://img.shields.io/badge/ORBIT-SPACE%20AI-C99B3B?style=flat-square&labelColor=101820)
+
+**Spacecraft image analysis & damage detection.**
+A CNN-based pipeline that inspects imagery to flag potential solar-panel damage.
+
+`Python` `TensorFlow` `CNN` `Computer Vision`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 MISSION 002 — GAMESENSE AI
+![](https://img.shields.io/badge/CLASS-ANALYTICS-35DDF5?style=flat-square&labelColor=101820)
+![](https://img.shields.io/badge/ARENA-GAMING-C99B3B?style=flat-square&labelColor=101820)
+
+**AI-powered gaming analytics.**
+Reads gameplay recordings to understand player behaviour, performance and room to improve.
+
+`Python` `OpenCV` `Machine Learning`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 MISSION 003 — A.L.I.T.A.
+![](https://img.shields.io/badge/CLASS-ASSISTANT-35DDF5?style=flat-square&labelColor=101820)
+![](https://img.shields.io/badge/CORE-LLM-C99B3B?style=flat-square&labelColor=101820)
+
+**Modular personal AI assistant.**
+Intelligent interaction and automation, built as swappable modules.
+
+`Python` `LLM Integration` `Modular Architecture`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌊 MISSION 004 — AQUAMIND
+![](https://img.shields.io/badge/CLASS-RESEARCH-35DDF5?style=flat-square&labelColor=101820)
+![](https://img.shields.io/badge/DEPTH-MARINE-C99B3B?style=flat-square&labelColor=101820)
+
+**Marine communication intelligence.**
+Research into marine communication systems and how AI can analyse them.
+
+`AI Research` `Communication Systems`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🧬 Inside A.L.I.T.A. — system architecture (click to expand)</b></summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    U([🎙️ User Input]) --> R{Intent Router}
+    R -->|conversation| L[🧠 LLM Core]
+    R -->|task| A[⚙️ Automation Modules]
+    L <--> M[(Memory)]
+    A --> T[🔌 Tools and APIs]
+    L --> O([💬 Response])
+    T --> O
+```
+
+<sub>Conceptual architecture — adjust to match your actual build.</sub>
+
+</details>
+
+---
+
+## ◈ 05 — GITHUB COMMAND CENTRE
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&count_private=true&title_color=0B6E8A&icon_color=A67C1F"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&count_private=true&bg_color=080C12&title_color=35DDF5&icon_color=C99B3B&text_color=EAFBFF" alt="GitHub stats"/>
+</picture>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080C12&title_color=35DDF5&text_color=EAFBFF" alt="Top languages"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=080C12&ring=35DDF5&fire=C99B3B&currStreakLabel=35DDF5" alt="Streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050810&color=35DDF5&line=35DDF5&point=C99B3B&area=true&area_color=13516A&hide_border=true&title_color=EAFBFF" alt="Activity graph"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies"/>
+
+### 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" alt="Contribution snake"/>
+
+</div>
+
+<sub>🐍 *The snake appears after you add the workflow in `.github/workflows/snake.yml` and run it once.*</sub>
+
+---
+
+## ◈ 06 — FLIGHT PLAN
+
+<div align="center">
+<img src="https://img.shields.io/badge/NEXT%20HORIZON-MISSION%20PLANNING-35DDF5?style=for-the-badge&labelColor=101820"/>
+</div>
+
+```mermaid
+timeline
+    title Trajectory
+    Phase 1 · Launch : Strong Python and ML foundations : Git and Linux fluency
+    Phase 2 · Ascent : Deep Learning and CNN projects : Computer vision portfolio
+    Phase 3 · Orbit : LLM engineering : A.L.I.T.A. goes modular
+    Phase 4 · Deep Space : Aerospace AI : Satellite intelligence : Autonomous systems
+```
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 AI ENGINEERING
+- [ ] Advanced Machine Learning
+- [ ] Deep Learning at scale
+- [ ] Production Computer Vision
+- [ ] LLM Engineering
+
+</td>
+<td width="50%" valign="top">
+
+### 🛰️ SPACE TECHNOLOGY
+- [ ] Aerospace AI
+- [ ] Satellite Intelligence
+- [ ] Autonomous Systems
+- [ ] Space Research
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**`NEXT STOP: BUILD SOMETHING EXTRAORDINARY.`**
+
+</div>
+
+---
+
+## ◈ 07 — OPEN TO COLLABORATION
+
+> 💡 **Ask me about:** computer vision · AI for space · building a modular AI assistant
+> 🤝 **Let's build:** research ideas, hackathons, open-source AI projects
+
+---
+
+## ◈ 08 — TRANSMISSION CHANNELS
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-ENGINEERING%20ARCHIVE-101820?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LINKEDIN-PROFESSIONAL%20NETWORK-101820?style=for-the-badge&logo=linkedin&logoColor=35DDF5"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/EMAIL-TRANSMISSION-101820?style=for-the-badge&logo=gmail&logoColor=C99B3B"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=13516A&label=PROFILE+VISITORS"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,40:10283A,80:13516A,100:050810&height=140&section=footer&animation=twinkling"/>
+
+### A.L.I.T.A. // SYSTEM STANDBY
+
+**THE FUTURE IS NOT A DESTINATION. IT'S AN ENGINEERING CHALLENGE.**
+
+`ADHITYA.exe // END OF TRANSMISSION`
+
+</div>
